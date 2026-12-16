@@ -1,0 +1,133 @@
+@charset "UTF-8";
+
+body {
+    background-color: hsl(30, 38%, 92%);
+}
+
+.rnk-container-card {
+    display: flex;
+    justify-content: center;
+    margin-top: 180px;
+}
+
+.rnk-preview-card {
+    display: flex;
+}
+
+.img1 {
+    max-height: 500px;
+    display: block;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+    max-width: 100%;
+}
+
+.rnk-preview-text {
+    max-width: 334px;
+    background-color: hsl(0, 0%, 100%);
+    padding-left: 36px;
+    padding-right: 36px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid white;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+h1 {
+    font-family: "Fraunces", serif;
+    font-weight: 900;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+    color: hsl(228, 12%, 48%);
+}
+
+.white {
+    color: white;
+    text-decoration: none;
+}
+
+.p-anterior {
+    font-family: "Montserrat", sans-serif;
+    color: hsl(228, 12%, 48%);
+    order: -1;
+    margin-bottom: 0px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.rnk-preco {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.preco1 {
+    color: hsl(158, 36%, 37%);
+    font-size: 36px;
+    font-weight: 700;
+    font-family: "Fraunces", serif;
+}
+
+.preco2 {
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+    font-family: "Fraunces", serif;
+}
+
+button {
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+}
+
+.btn {
+    --bs-btn-bg: hsl(158, 36%, 37%);
+}
+
+footer {
+    margin-top: 10px;
+}
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center;
+}
+    
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+@media (max-width: 768px) {
+    .rnk-container-card {
+        margin-top: 60px;
+        margin-bottom: 0px;
+    }
+
+    .rnk-preview-card {
+        flex-direction: column;
+    }
+
+    .rnk-preview-text {
+        max-width: 400px;
+        border-top-right-radius: 0px;
+        border-bottom-right-radius: 12px;
+        border-bottom-left-radius: 12px;
+    }
+
+    .img1 {
+        max-height: 390px;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        border-bottom-left-radius: 0px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
