@@ -90,6 +90,10 @@ button {
     --bs-btn-bg: hsl(158, 36%, 37%);
 }
 
+.btn:hover {
+    --bs-btn-hover-bg: hsl(158, 42%, 18%);
+}
+
 footer {
     margin-top: 10px;
 }
