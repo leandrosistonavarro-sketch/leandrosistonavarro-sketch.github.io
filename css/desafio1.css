@@ -7,7 +7,7 @@ body {
 .rnk-container-card {
     display: flex;
     justify-content: center;
-    margin-top: 180px;
+    margin-top: 10rem;
 }
 
 .rnk-preview-card {
@@ -17,8 +17,8 @@ body {
 .img1 {
     max-height: 500px;
     display: block;
-    border-top-left-radius: 12px;
-    border-bottom-left-radius: 12px;
+    border-top-left-radius: 0.75rem;
+    border-bottom-left-radius: 0.75rem;
     max-width: 100%;
 }
 
@@ -30,8 +30,8 @@ body {
     display: flex;
     flex-direction: column;
     border: 1px solid white;
-    border-top-right-radius: 12px;
-    border-bottom-right-radius: 12px;
+    border-top-right-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
 }
 
 h1 {
@@ -53,17 +53,16 @@ p {
     font-family: "Montserrat", sans-serif;
     color: hsl(228, 12%, 48%);
     order: -1;
-    margin-bottom: 0px;
     text-transform: uppercase;
     letter-spacing: 5px;
-    margin-top: 24px;
-    margin-bottom: 24px;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
 }
 
 .rnk-preco {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 1.5rem;
 }
 
 .preco1 {
@@ -81,8 +80,8 @@ p {
 }
 
 button {
-    margin-top: 24px;
-    margin-bottom: 24px;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
 
 }
 
@@ -95,7 +94,7 @@ button {
 }
 
 footer {
-    margin-top: 10px;
+    margin-top: 1rem;
 }
 
 .attribution { 
@@ -107,10 +106,10 @@ footer {
     color: hsl(228, 45%, 44%); 
 }
 
-@media (max-width: 768px) {
+@media (max-width: 48rem) {
     .rnk-container-card {
-        margin-top: 60px;
-        margin-bottom: 0px;
+        margin-top: 3.75rem;
+        margin-bottom: 0rem;
     }
 
     .rnk-preview-card {
@@ -118,17 +117,17 @@ footer {
     }
 
     .rnk-preview-text {
-        max-width: 400px;
-        border-top-right-radius: 0px;
-        border-bottom-right-radius: 12px;
-        border-bottom-left-radius: 12px;
+        max-width: 25rem;
+        border-top-right-radius: 0rem;
+        border-bottom-right-radius: 1rem;
+        border-bottom-left-radius: 1rem;
     }
 
     .img1 {
         max-height: 390px;
-        border-top-left-radius: 12px;
-        border-top-right-radius: 12px;
-        border-bottom-left-radius: 0px;
+        border-top-left-radius: 1rem;
+        border-top-right-radius: 1rem;
+        border-bottom-left-radius: 0rem;
     }
 
     p {
