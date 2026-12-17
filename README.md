@@ -11,7 +11,6 @@
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
-
 ## Links
 
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
@@ -45,13 +44,10 @@ body {
 
 - rounded borders - ChatGPT helped me for creation of the CSS code for borders without using Bootstrap. I really liked this pattern and will use it going forward.
 
-
-
 ## AI Collaboration
 
 - I use ChatGPT
 - for the CSS formatting
-
 
 ## Author
 
