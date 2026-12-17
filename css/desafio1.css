@@ -15,7 +15,7 @@ body {
 }
 
 .img1 {
-    max-height: 500px;
+    max-height: 31.25rem;
     display: block;
     border-top-left-radius: 0.75rem;
     border-bottom-left-radius: 0.75rem;
@@ -23,10 +23,10 @@ body {
 }
 
 .rnk-preview-text {
-    max-width: 334px;
+    max-width: 21rem;
     background-color: hsl(0, 0%, 100%);
-    padding-left: 36px;
-    padding-right: 36px;
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
     display: flex;
     flex-direction: column;
     border: 1px solid white;
@@ -54,7 +54,7 @@ p {
     color: hsl(228, 12%, 48%);
     order: -1;
     text-transform: uppercase;
-    letter-spacing: 5px;
+    letter-spacing: 0.25rem;
     margin-top: 1.5rem;
     margin-bottom: 1.5rem;
 }
@@ -67,7 +67,7 @@ p {
 
 .preco1 {
     color: hsl(158, 36%, 37%);
-    font-size: 36px;
+    font-size: 2.25rem;
     font-weight: 700;
     font-family: "Fraunces", serif;
 }
@@ -106,7 +106,7 @@ footer {
     color: hsl(228, 45%, 44%); 
 }
 
-@media (max-width: 48rem) {
+@media screen and (width <= 48rem) {
     .rnk-container-card {
         margin-top: 3.75rem;
         margin-bottom: 0rem;
@@ -124,13 +124,13 @@ footer {
     }
 
     .img1 {
-        max-height: 390px;
+        max-height: 24.43rem;
         border-top-left-radius: 1rem;
         border-top-right-radius: 1rem;
         border-bottom-left-radius: 0rem;
     }
 
     p {
-        font-size: 14px;
+        font-size: 0.95rem;
     }
 }
